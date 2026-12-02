@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+storage/
+screenshots/
+config.json
+m0_*.png
+m0_*.json
+inspect_*.png
+inspect_*.json
+test_*.png
+*.log
+.DS_Store
